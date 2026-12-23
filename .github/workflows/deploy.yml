@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip site archive
-        run: unzip -o site.zip -d ./dist
+        run: unzip -o alborz-jack-dist.zip -d ./dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
